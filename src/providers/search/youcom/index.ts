@@ -73,6 +73,7 @@ export class YoucomSearchProvider implements SearchProvider {
 							'Content-Type': 'application/json',
 						},
 						body: JSON.stringify(request_body),
+						signal: AbortSignal.timeout(config.search.youcom.timeout),
 					},
 				);
 				const data = parse_provider_response(

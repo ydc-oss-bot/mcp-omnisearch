@@ -48,7 +48,8 @@ working.
 
 ### `web_search`
 
-Search the web with Tavily, Brave, Kagi, Exa, Kagi Enrichment, or You.com.
+Search the web with Tavily, Brave, Kagi, Exa, Kagi Enrichment, or
+You.com.
 
 ```json
 {
@@ -140,5 +141,5 @@ Built on
 [Model Context Protocol](https://github.com/modelcontextprotocol),
 [Tavily](https://tavily.com), [Kagi](https://kagi.com),
 [Brave Search](https://search.brave.com), [Exa AI](https://exa.ai),
-[Linkup](https://linkup.so), [Firecrawl](https://firecrawl.dev),
-and [You.com](https://you.com).
+[Linkup](https://linkup.so), [Firecrawl](https://firecrawl.dev), and
+[You.com](https://you.com).

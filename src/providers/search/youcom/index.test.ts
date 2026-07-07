@@ -93,6 +93,7 @@ describe('YoucomSearchProvider', () => {
 			'X-API-Key': 'test-ydc-key',
 			'Content-Type': 'application/json',
 		});
+		expect(init?.signal).toBeInstanceOf(AbortSignal);
 		expect(JSON.parse(init?.body as string)).toMatchObject({
 			query: 'rust async runtime',
 			max_results: 5,
