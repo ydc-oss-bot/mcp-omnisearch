@@ -36,7 +36,8 @@ working.
 				"GITHUB_API_KEY": "your-github-token",
 				"EXA_API_KEY": "your-exa-key",
 				"LINKUP_API_KEY": "your-linkup-key",
-				"FIRECRAWL_API_KEY": "your-firecrawl-key"
+				"FIRECRAWL_API_KEY": "your-firecrawl-key",
+				"YDC_API_KEY": "your-youcom-key"
 			}
 		}
 	}
@@ -47,7 +48,8 @@ working.
 
 ### `web_search`
 
-Search the web with Tavily, Brave, Kagi, Exa, or Kagi Enrichment.
+Search the web with Tavily, Brave, Kagi, Exa, Kagi Enrichment, or
+You.com.
 
 ```json
 {
@@ -83,7 +85,7 @@ Search GitHub code, repositories, or users.
 ### `web_extract`
 
 Extract, crawl, scrape, summarize, or find similar content with
-Tavily, Kagi, Firecrawl, or Exa.
+Tavily, Kagi, Firecrawl, Exa, or You.com.
 
 ```json
 {
@@ -115,6 +117,7 @@ Tavily, Kagi, Firecrawl, or Exa.
 - `EXA_API_KEY`
 - `LINKUP_API_KEY`
 - `FIRECRAWL_API_KEY`
+- `YDC_API_KEY`
 - `FIRECRAWL_BASE_URL` optional, for self-hosted Firecrawl
 - `OMNISEARCH_LARGE_RESULT_MODE` optional, `file` default or `inline`
 
@@ -138,4 +141,5 @@ Built on
 [Model Context Protocol](https://github.com/modelcontextprotocol),
 [Tavily](https://tavily.com), [Kagi](https://kagi.com),
 [Brave Search](https://search.brave.com), [Exa AI](https://exa.ai),
-[Linkup](https://linkup.so), and [Firecrawl](https://firecrawl.dev).
+[Linkup](https://linkup.so), [Firecrawl](https://firecrawl.dev), and
+[You.com](https://you.com).
